@@ -13,6 +13,12 @@ Built by **Atigbi Egbaseimokumor — Marine & Renewable Energy Engineer**.
 *Photorealistic illustrative render embedded in the SVG so it displays on
 GitHub; the dashboard uses the 2048×1152 HD JPG. Not a real property.*
 
+
+**▶ Watch the narrated HD project presentation — professional audio explains the engineering work, methods and headline results.**
+
+https://github.com/user-attachments/assets/82291771-1495-4ee5-9de5-d226a1ea9b2d
+
+
 ![Assessment workflow](assets/heat_loss_flow_animated.svg)
 
 > **Important:** This is a screening toolkit. It is **not** an EPC, RdSAP,
