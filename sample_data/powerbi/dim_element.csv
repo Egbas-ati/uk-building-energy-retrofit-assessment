@@ -1,0 +1,7 @@
+element,kind,area_m2,u_value,evidence,heat_loss_wk
+"External walls (cavity, unfilled)",wall,82,1.5,default,123.0
+Roof (100 mm loft insulation),roof,46,0.35,observed,16.1
+Ground floor (suspended timber),floor,46,0.65,assumed,29.9
+Windows (older double glazing),window,14,2.8,observed,39.2
+External doors,door,3.6,2.2,observed,7.9
+Party wall,party_wall,38,0.0,assumed,0.0

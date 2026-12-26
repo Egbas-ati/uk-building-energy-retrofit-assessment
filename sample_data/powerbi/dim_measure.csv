@@ -1,0 +1,11 @@
+id,measure,sequence,cost_mid_gbp,disruption,bill_saving_gbp_yr,carbon_saving_kg_yr,peak_load_kw_after,simple_payback_years,gbp_per_tonne_co2e_yr,embodied_co2e_kg,risk_flags
+loft_insulation,Loft insulation to 300 mm,2,1050.0,low,51,84,6.48,20.6,12500,180,Maintain eaves ventilation; check roof leaks first
+draught_proofing,Draught proofing & airtightness,2,600.0,low,113,188,6.21,5.3,3191,40,Do not seal without a ventilation strategy (Part F)
+heating_controls,Smart heating controls & zoning,2,625.0,low,122,203,6.7,5.1,3079,30,
+cavity_wall_fill,Cavity wall insulation,3,1900.0,low,387,643,5.0,4.9,2955,420,Survey cavity condition and exposure zone; not for defective masonry
+floor_insulation,Suspended floor insulation,3,2700.0,medium,92,152,6.3,29.3,17763,350,Keep sub-floor ventilation; check joist condition and damp
+external_wall_insulation,External wall insulation (EWI),4,12000.0,high,489,812,4.56,24.5,14778,2600,Moisture detailing at reveals/sills; planning and boundary checks
+glazing_upgrade,Glazing upgrade (low-e double/triple),5,6250.0,medium,105,174,6.24,59.5,35920,900,Trickle ventilation / Part F background ventilation must be maintained
+door_upgrade,Insulated external doors,5,1800.0,low,18,30,6.62,100.0,60000,220,
+mvhr,MVHR ventilation,6,6000.0,high,308,512,5.35,19.5,11719,650,Airtightness target needed; filter maintenance; condensate route
+solar_pv,Rooftop solar PV 3.5 kWp,7,6500.0,medium,684,176,6.7,9.5,36932,1400,"Roof condition, DNO notification (G98/G99), shading survey"

@@ -1,0 +1,6 @@
+scenario,heating,capex_gbp,peak_heat_load_kw,annual_bill_gbp,co2e_kg,gas_kwh,electricity_kwh,primary_energy_kwh_m2,indicative_score,indicative_band
+Baseline (gas boiler),gas_boiler,0,6.7,2892,3307,16413,2400,240.8,56,D
+Fabric-first package (gas),gas_boiler,6875.0,3.89,2180,2123,9921,2400,161.0,68,D
+Fabric-first + ASHP,ashp,11875.0,3.89,1836,655,0,5004,81.6,74,C
+Deep retrofit + ASHP + PV,ashp,44425.0,2.05,851,359,0,2743,44.8,91,B
+ASHP only (no fabric),ashp,5000,6.7,2393,879,0,6708,109.4,65,D

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+building_energy_retrofit_report.pdf
+building_energy_retrofit_report.xlsx

@@ -1,0 +1,30 @@
+-- UK Building Energy & Retrofit Assessment Toolkit: 28 DAX measures
+-- Screening outputs only; indicative band is NOT an EPC/RdSAP rating.
+Annual Bill GBP = SUM ( fact_scenario[annual_bill_gbp] )
+CO2e kg = SUM ( fact_scenario[co2e_kg] )
+Peak Heat Load kW = MAX ( fact_scenario[peak_heat_load_kw] )
+Capex GBP = SUM ( fact_scenario[capex_gbp] )
+Gas kWh = SUM ( fact_scenario[gas_kwh] )
+Electricity kWh = SUM ( fact_scenario[electricity_kwh] )
+Bill per m2 = DIVIDE ( [Annual Bill GBP], SUM ( dim_property[floor_area_m2] ) )
+CO2e per m2 = DIVIDE ( [CO2e kg], SUM ( dim_property[floor_area_m2] ) )
+Primary Energy per m2 = AVERAGE ( fact_scenario[primary_energy_kwh_m2] )
+Indicative Score = MAX ( fact_scenario[indicative_score] )
+Baseline Bill GBP = CALCULATE ( [Annual Bill GBP], fact_scenario[scenario] = "Baseline (gas boiler)" )
+Baseline CO2e kg = CALCULATE ( [CO2e kg], fact_scenario[scenario] = "Baseline (gas boiler)" )
+Bill Saving vs Baseline = [Baseline Bill GBP] - [Annual Bill GBP]
+Carbon Saving vs Baseline = [Baseline CO2e kg] - [CO2e kg]
+Carbon Saving pct = DIVIDE ( [Carbon Saving vs Baseline], [Baseline CO2e kg] )
+Bill Saving pct = DIVIDE ( [Bill Saving vs Baseline], [Baseline Bill GBP] )
+Simple Payback Years = DIVIDE ( [Capex GBP], [Bill Saving vs Baseline] )
+GBP per Tonne CO2e Saved = DIVIDE ( [Capex GBP], [Carbon Saving vs Baseline] / 1000 )
+Peak Load Reduction kW = CALCULATE ( [Peak Heat Load kW], fact_scenario[scenario] = "Baseline (gas boiler)" ) - [Peak Heat Load kW]
+Total Fabric Heat Loss WK = SUM ( dim_element[heat_loss_wk] )
+Default Evidence Share = DIVIDE ( CALCULATE ( SUM ( dim_element[heat_loss_wk] ), dim_element[evidence] = "default" ), [Total Fabric Heat Loss WK] )
+Rooms Needing Emitter Upgrade = CALCULATE ( COUNTROWS ( dim_room ), dim_room[emitter_ok_45c] = FALSE() )
+Emitter Shortfall kW = SUMX ( dim_room, MAX ( dim_room[peak_kw] - dim_room[radiator_kw_45_35], 0 ) )
+Measure Bill Saving = SUM ( dim_measure[bill_saving_gbp_yr] )
+Measure Carbon Saving = SUM ( dim_measure[carbon_saving_kg_yr] )
+Monthly Space Heat kWh = SUM ( fact_monthly[space_heat_kwh] )
+Zone BER TER Ratio = AVERAGE ( fact_zone[ber_ter_ratio] )
+Zone Energy Use per m2 = AVERAGE ( fact_zone[energy_use_kwh_m2] )

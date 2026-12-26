@@ -1,0 +1,61 @@
+scenario,month,month_index,space_heat_kwh
+Baseline (gas boiler),Jan,1,1928
+Baseline (gas boiler),Feb,2,1695
+Baseline (gas boiler),Mar,3,1461
+Baseline (gas boiler),Apr,4,1052
+Baseline (gas boiler),May,5,643
+Baseline (gas boiler),Jun,6,292
+Baseline (gas boiler),Jul,7,140
+Baseline (gas boiler),Aug,8,164
+Baseline (gas boiler),Sep,9,467
+Baseline (gas boiler),Oct,10,935
+Baseline (gas boiler),Nov,11,1402
+Baseline (gas boiler),Dec,12,1508
+Fabric-first package (gas),Jan,1,1029
+Fabric-first package (gas),Feb,2,904
+Fabric-first package (gas),Mar,3,779
+Fabric-first package (gas),Apr,4,561
+Fabric-first package (gas),May,5,343
+Fabric-first package (gas),Jun,6,156
+Fabric-first package (gas),Jul,7,75
+Fabric-first package (gas),Aug,8,87
+Fabric-first package (gas),Sep,9,249
+Fabric-first package (gas),Oct,10,499
+Fabric-first package (gas),Nov,11,748
+Fabric-first package (gas),Dec,12,804
+Fabric-first + ASHP,Jan,1,1029
+Fabric-first + ASHP,Feb,2,904
+Fabric-first + ASHP,Mar,3,779
+Fabric-first + ASHP,Apr,4,561
+Fabric-first + ASHP,May,5,343
+Fabric-first + ASHP,Jun,6,156
+Fabric-first + ASHP,Jul,7,75
+Fabric-first + ASHP,Aug,8,87
+Fabric-first + ASHP,Sep,9,249
+Fabric-first + ASHP,Oct,10,499
+Fabric-first + ASHP,Nov,11,748
+Fabric-first + ASHP,Dec,12,804
+Deep retrofit + ASHP + PV,Jan,1,542
+Deep retrofit + ASHP + PV,Feb,2,476
+Deep retrofit + ASHP + PV,Mar,3,410
+Deep retrofit + ASHP + PV,Apr,4,295
+Deep retrofit + ASHP + PV,May,5,181
+Deep retrofit + ASHP + PV,Jun,6,82
+Deep retrofit + ASHP + PV,Jul,7,39
+Deep retrofit + ASHP + PV,Aug,8,46
+Deep retrofit + ASHP + PV,Sep,9,131
+Deep retrofit + ASHP + PV,Oct,10,263
+Deep retrofit + ASHP + PV,Nov,11,394
+Deep retrofit + ASHP + PV,Dec,12,423
+ASHP only (no fabric),Jan,1,1928
+ASHP only (no fabric),Feb,2,1695
+ASHP only (no fabric),Mar,3,1461
+ASHP only (no fabric),Apr,4,1052
+ASHP only (no fabric),May,5,643
+ASHP only (no fabric),Jun,6,292
+ASHP only (no fabric),Jul,7,140
+ASHP only (no fabric),Aug,8,164
+ASHP only (no fabric),Sep,9,467
+ASHP only (no fabric),Oct,10,935
+ASHP only (no fabric),Nov,11,1402
+ASHP only (no fabric),Dec,12,1508

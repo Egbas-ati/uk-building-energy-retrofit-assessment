@@ -1,0 +1,5 @@
+zone,activity,floor_area_m2,hvac,gas_kwh,electricity_kwh,lighting_kwh,energy_use_kwh_m2,ber_style_kgco2_m2,ter_style_kgco2_m2,ber_ter_ratio,primary_energy_kwh_m2
+Office floor (existing gas),office,500,gas_boiler_radiators,33523,30810,10530,128.7,20.29,8.7,2.33,168.3
+Office floor (heat pump + LED),office,500,vrf_heat_pump,0,35428,7020,70.9,9.28,8.7,1.07,106.4
+Retail unit,retail,320,gas_boiler_radiators,24727,26458,13709,160.0,24.92,9.33,2.67,211.4
+Warehouse,warehouse,1200,gas_boiler_radiators,64091,34920,16200,82.5,13.55,5.37,2.52,104.0
